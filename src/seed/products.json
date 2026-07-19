@@ -1,0 +1,507 @@
+[
+  {
+    "variants": [
+      {
+        "size": "XS",
+        "color": "Rust",
+        "stock": 1
+      },
+      {
+        "size": "S",
+        "color": "Rust",
+        "stock": 2
+      },
+      {
+        "size": "M",
+        "color": "Rust",
+        "stock": 3
+      },
+      {
+        "size": "L",
+        "color": "Rust",
+        "stock": 2
+      },
+      {
+        "size": "XL",
+        "color": "Rust",
+        "stock": 1
+      },
+      {
+        "size": "XS",
+        "color": "Emerald",
+        "stock": 1
+      },
+      {
+        "size": "S",
+        "color": "Emerald",
+        "stock": 2
+      },
+      {
+        "size": "M",
+        "color": "Emerald",
+        "stock": 3
+      },
+      {
+        "size": "L",
+        "color": "Emerald",
+        "stock": 2
+      },
+      {
+        "size": "XL",
+        "color": "Emerald",
+        "stock": 1
+      },
+      {
+        "size": "XS",
+        "color": "Black",
+        "stock": 1
+      },
+      {
+        "size": "S",
+        "color": "Black",
+        "stock": 2
+      },
+      {
+        "size": "M",
+        "color": "Black",
+        "stock": 2
+      },
+      {
+        "size": "L",
+        "color": "Black",
+        "stock": 1
+      },
+      {
+        "size": "XL",
+        "color": "Black",
+        "stock": 0
+      }
+    ],
+    "colors": [
+      {
+        "name": "Rust",
+        "hex": "#B4532F"
+      },
+      {
+        "name": "Emerald",
+        "hex": "#2F6F5E"
+      },
+      {
+        "name": "Black",
+        "hex": "#1A1613"
+      }
+    ],
+    "wasPrice": null,
+    "isNew": true,
+    "name": "Velvet Wrap Dress",
+    "type": "dress",
+    "cat": "dresses",
+    "price": 63800,
+    "description": "A soft velvet wrap dress with a self-tie waist and a fluid, flattering drape. Styled by Humi with strappy heels for evening, or flats for a daytime look."
+  },
+  {
+    "variants": [
+      {
+        "size": "XS",
+        "color": null,
+        "stock": 4
+      },
+      {
+        "size": "S",
+        "color": null,
+        "stock": 8
+      },
+      {
+        "size": "M",
+        "color": null,
+        "stock": 10
+      },
+      {
+        "size": "L",
+        "color": null,
+        "stock": 6
+      },
+      {
+        "size": "XL",
+        "color": null,
+        "stock": 3
+      }
+    ],
+    "colors": [],
+    "wasPrice": null,
+    "isNew": true,
+    "name": "Silk Cami Top",
+    "type": "top",
+    "cat": "tops",
+    "price": 26900,
+    "description": "A pure silk camisole with adjustable straps and a bias cut that skims rather than clings. Humi's go-to layering piece."
+  },
+  {
+    "variants": [
+      {
+        "size": "XS",
+        "color": null,
+        "stock": 2
+      },
+      {
+        "size": "S",
+        "color": null,
+        "stock": 5
+      },
+      {
+        "size": "M",
+        "color": null,
+        "stock": 7
+      },
+      {
+        "size": "L",
+        "color": null,
+        "stock": 5
+      },
+      {
+        "size": "XL",
+        "color": null,
+        "stock": 2
+      }
+    ],
+    "colors": [],
+    "wasPrice": 61600,
+    "isNew": false,
+    "name": "Tailored Wide Trouser",
+    "type": "trouser",
+    "cat": "bottoms",
+    "price": 49800,
+    "description": "High-waisted, wide-leg trousers with a crisp tailored finish. Runs true to size with room through the leg."
+  },
+  {
+    "variants": [
+      {
+        "size": "XS",
+        "color": null,
+        "stock": 1
+      },
+      {
+        "size": "S",
+        "color": null,
+        "stock": 3
+      },
+      {
+        "size": "M",
+        "color": null,
+        "stock": 4
+      },
+      {
+        "size": "L",
+        "color": null,
+        "stock": 3
+      },
+      {
+        "size": "XL",
+        "color": null,
+        "stock": 1
+      }
+    ],
+    "colors": [],
+    "wasPrice": null,
+    "isNew": true,
+    "name": "Faux Fur Trim Coat",
+    "type": "jacket",
+    "cat": "outerwear",
+    "price": 95200,
+    "description": "A statement wool-blend coat finished with a faux fur collar. Warm enough for winter evenings, roomy enough to layer under."
+  },
+  {
+    "variants": [],
+    "colors": [],
+    "wasPrice": 21800,
+    "isNew": false,
+    "name": "Statement Hoop Earrings",
+    "type": "accessory",
+    "cat": "accessories",
+    "price": 16200,
+    "stock": 25,
+    "description": "Oversized gold-tone hoops with a lightweight hollow build, so they look bold without pulling on your ears."
+  },
+  {
+    "variants": [
+      {
+        "size": "XS",
+        "color": null,
+        "stock": 2
+      },
+      {
+        "size": "S",
+        "color": null,
+        "stock": 4
+      },
+      {
+        "size": "M",
+        "color": null,
+        "stock": 5
+      },
+      {
+        "size": "L",
+        "color": null,
+        "stock": 3
+      },
+      {
+        "size": "XL",
+        "color": null,
+        "stock": 0
+      }
+    ],
+    "colors": [],
+    "wasPrice": 68600,
+    "isNew": false,
+    "name": "Satin Slip Dress",
+    "type": "dress",
+    "cat": "dresses",
+    "price": 54900,
+    "description": "A bias-cut satin slip with adjustable straps. Humi wears hers layered under the Faux Fur Trim Coat."
+  },
+  {
+    "variants": [
+      {
+        "size": "XS",
+        "color": null,
+        "stock": 3
+      },
+      {
+        "size": "S",
+        "color": null,
+        "stock": 7
+      },
+      {
+        "size": "M",
+        "color": null,
+        "stock": 9
+      },
+      {
+        "size": "L",
+        "color": null,
+        "stock": 6
+      },
+      {
+        "size": "XL",
+        "color": null,
+        "stock": 4
+      }
+    ],
+    "colors": [],
+    "wasPrice": null,
+    "isNew": true,
+    "name": "Ribbed Knit Sweater",
+    "type": "top",
+    "cat": "tops",
+    "price": 35800,
+    "description": "A fine-gauge ribbed sweater with a relaxed crew neck. Soft, warm, and easy to dress up or down."
+  },
+  {
+    "variants": [
+      {
+        "size": "XS",
+        "color": null,
+        "stock": 2
+      },
+      {
+        "size": "S",
+        "color": null,
+        "stock": 6
+      },
+      {
+        "size": "M",
+        "color": null,
+        "stock": 6
+      },
+      {
+        "size": "L",
+        "color": null,
+        "stock": 4
+      },
+      {
+        "size": "XL",
+        "color": null,
+        "stock": 1
+      }
+    ],
+    "colors": [],
+    "wasPrice": 55400,
+    "isNew": false,
+    "name": "Pleated Midi Skirt",
+    "type": "skirt",
+    "cat": "bottoms",
+    "price": 44200,
+    "description": "A fluid pleated midi skirt that moves with you. Sits at the natural waist with a concealed side zip."
+  },
+  {
+    "variants": [
+      {
+        "size": "XS",
+        "color": "Black",
+        "stock": 1
+      },
+      {
+        "size": "S",
+        "color": "Black",
+        "stock": 1
+      },
+      {
+        "size": "M",
+        "color": "Black",
+        "stock": 2
+      },
+      {
+        "size": "L",
+        "color": "Black",
+        "stock": 1
+      },
+      {
+        "size": "XL",
+        "color": "Black",
+        "stock": 0
+      },
+      {
+        "size": "XS",
+        "color": "Camel",
+        "stock": 0
+      },
+      {
+        "size": "S",
+        "color": "Camel",
+        "stock": 1
+      },
+      {
+        "size": "M",
+        "color": "Camel",
+        "stock": 1
+      },
+      {
+        "size": "L",
+        "color": "Camel",
+        "stock": 1
+      },
+      {
+        "size": "XL",
+        "color": "Camel",
+        "stock": 0
+      }
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#1A1613"
+      },
+      {
+        "name": "Camel",
+        "hex": "#B8925C"
+      }
+    ],
+    "wasPrice": null,
+    "isNew": true,
+    "name": "Structured Blazer",
+    "type": "jacket",
+    "cat": "outerwear",
+    "price": 74200,
+    "description": "A sharply tailored single-breasted blazer with a nipped waist. Works equally well over a dress or with jeans."
+  },
+  {
+    "variants": [],
+    "colors": [],
+    "wasPrice": null,
+    "isNew": true,
+    "name": "Chain Link Belt",
+    "type": "accessory",
+    "cat": "accessories",
+    "price": 17900,
+    "stock": 40,
+    "description": "A chunky gold-tone chain belt that adjusts to fit, worn low on the hip or cinched at the waist."
+  },
+  {
+    "variants": [
+      {
+        "color": "Petal",
+        "size": null,
+        "stock": 12
+      },
+      {
+        "color": "Berry",
+        "size": null,
+        "stock": 10
+      },
+      {
+        "color": "Rosewood",
+        "size": null,
+        "stock": 8
+      }
+    ],
+    "colors": [
+      {
+        "name": "Petal",
+        "hex": "#C97B86"
+      },
+      {
+        "name": "Berry",
+        "hex": "#A83D5C"
+      },
+      {
+        "name": "Rosewood",
+        "hex": "#8C3F39"
+      }
+    ],
+    "wasPrice": null,
+    "isNew": true,
+    "name": "Rose Petal Lip Tint",
+    "type": "lipstick",
+    "cat": "beauty",
+    "price": 8900,
+    "description": "A sheer, buildable lip and cheek tint in a rosy petal shade. Buildable from a natural flush to a bold stain."
+  },
+  {
+    "variants": [],
+    "colors": [],
+    "wasPrice": 10100,
+    "isNew": false,
+    "name": "Velvet Matte Lipstick",
+    "type": "lipstick",
+    "cat": "beauty",
+    "price": 7800,
+    "stock": 0,
+    "description": "A long-wearing matte lipstick with a comfortable, non-drying finish. Currently out of stock while we restock."
+  },
+  {
+    "variants": [],
+    "colors": [],
+    "wasPrice": null,
+    "isNew": true,
+    "name": "Signature Eau de Parfum",
+    "type": "perfume",
+    "cat": "beauty",
+    "price": 26900,
+    "stock": 15,
+    "description": "Humi's signature scent — warm amber and soft florals with a hint of citrus up top. Long-lasting and unisex."
+  },
+  {
+    "variants": [],
+    "colors": [],
+    "wasPrice": 20200,
+    "isNew": false,
+    "name": "Hydrating Face Serum",
+    "type": "skincare",
+    "cat": "beauty",
+    "price": 16200,
+    "stock": 20,
+    "description": "A lightweight hyaluronic acid serum that absorbs fast and layers well under moisturizer and makeup."
+  },
+  {
+    "variants": [],
+    "colors": [],
+    "wasPrice": null,
+    "isNew": false,
+    "name": "Silk Finish Setting Powder",
+    "type": "skincare",
+    "cat": "beauty",
+    "price": 9500,
+    "stock": 12,
+    "description": "A finely milled translucent powder that sets makeup without adding shine or heaviness."
+  }
+]
